@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Personal Finance Dashboard</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2 class="logo">FinTru<span>.</span></h2>
+
+            <nav>
+                <a href="#" class="nav-link active">Dashboard</a>
+                <a href="#" class="nav-link">Transactions</a>
+                <a href="#" class="nav-link">Budgets</a>
+                <a href="#" class="nav-link">Reports</a>
+                <a href="#" class="nav-link">Settings</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>Personal Finance Manager</p>
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Header -->
+            <header class="header">
+
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Welcome back! Here's your financial overview.</p>
+                </div>
+
+                <div class="profile">
+                    <div class="avatar">U</div>
+                    <span>My Account</span>
+                </div>
+
+            </header>
+
+
+            <!-- Financial Cards -->
+            <section class="cards">
+
+                <div class="card">
+                    <p>Total Balance</p>
+                    <h2 id="totalBalance">₹50,000</h2>
+                    <span class="positive">Your available balance</span>
+                </div>
+
+                <div class="card">
+                    <p>Total Income</p>
+                    <h2 id="totalIncome">₹65,000</h2>
+                    <span class="positive">Money received</span>
+                </div>
+
+                <div class="card">
+                    <p>Total Expenses</p>
+                    <h2 id="totalExpense">₹15,000</h2>
+                    <span class="negative">Money spent</span>
+                </div>
+
+            </section>
+
+
+            <!-- Content Area -->
+            <section class="content-grid">
+
+                <div class="panel">
+                    <h3>Financial Overview</h3>
+                    <p>Your income and expenses will appear here.</p>
+                    <div class="chart-placeholder">
+                        Chart Coming Soon
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <h3>Recent Transactions</h3>
+
+<!-- Content Area -->
+<section class="content-grid">
+
+    <!-- Add Transaction Form -->
+    <div class="panel">
+
+        <h3>Add New Transaction</h3>
+
+        <form id="transactionForm">
+
+            <div class="form-group">
+                <label>Description</label>
+                <input
+                    type="text"
+                    id="description"
+                    placeholder="e.g. Shopping, Salary"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label>Amount (₹)</label>
+                <input
+                    type="number"
+                    id="amount"
+                    placeholder="Enter amount"
+                    min="0.01"
+                    step="0.01"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label>Transaction Type</label>
+                <select id="type">
+                    <option value="income">Income</option>
+                    <option value="expense">Expense</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Category</label>
+                <select id="category">
+                    <option value="Salary">Salary</option>
+                    <option value="Food">Food</option>
+                    <option value="Shopping">Shopping</option>
+                    <option value="Travel">Travel</option>
+                    <option value="Education">Education</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <button type="submit" class="add-btn">
+                + Add Transaction
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <!-- Recent Transactions -->
+    <div class="panel">
+
+        <h3>Recent Transactions</h3>
+
+        <div id="transactionList">
+
+            <p class="empty-message">
+                No transactions yet.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
